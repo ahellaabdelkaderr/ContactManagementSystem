@@ -1,0 +1,5 @@
+﻿Build started at 12:46 AM...
+1>------ Build started: Project: ContactManagementSystem, Configuration: Debug Any CPU ------
+1>  ContactManagementSystem -> C:\ContactManagementSystem\ContactManagementSystem\bin\Debug\net11.0-windows\ContactManagementSystem.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 12:46 AM and took 02.833 seconds ==========
