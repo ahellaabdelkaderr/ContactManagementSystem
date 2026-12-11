@@ -12,7 +12,7 @@
 	  <Compile Include="Search.fs" />
 	  <Compile Include="FileStorage.fs" />
 	  <Compile Include="ErrorHandling.fs" />
-	  <Compile Include="AsycOperations.fs" />
+	  <Compile Include="AsyncOperations.fs" />
 	  <Compile Include="ContactUI.fs" />
 	  <Compile Include="Program.fs" />
   </ItemGroup>
