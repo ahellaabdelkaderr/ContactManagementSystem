@@ -7,7 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="Program.fs" />
+	  <Compile Include="Contact.fs" />
+	  <Compile Include="ContactOperations.fs" />
+	  <Compile Include="Search.fs" />
+	  <Compile Include="FileStorage.fs" />
+	  <Compile Include="ErrorHandling.fs" />
+	  <Compile Include="AsycOperations.fs" />
+	  <Compile Include="ContactUI.fs" />
+	  <Compile Include="Program.fs" />
   </ItemGroup>
 
 </Project>
